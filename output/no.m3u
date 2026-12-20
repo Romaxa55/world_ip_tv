@@ -1,9 +1,17 @@
 #EXTM3U
 #EXTINF:-1 tvg-logo="https://i.imgur.com/nCAt3QN.png" group-title="Norway",Canal Motor (720p)
 https://digicom.hls.iptvdc.com/canalmotor/index.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png" group-title="Norway",Discovery Channel (Norway) (1080p)
+http://edge02.cdn.omxx.net/live/no/no/discovery/discovery_channel_hd/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/8WHxcei.png" group-title="Norway",FEM (1080p)
+http://edge02.cdn.omxx.net/live/no/no/unit/fem/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/9tj8ds7.png" group-title="Norway",NRK1 (720p)
 http://185.19.191.171:8090/NRK1/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/SiAdoK9.png" group-title="Norway",NRK2
+http://edge02.cdn.omxx.net/live/no/no/unit/nrk_2_hd/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/HHxGQGD/TVO-kanalbanner-page-0002-1-removebg-preview-300x94.png" group-title="Norway",TV Ostfold (1080p)
 https://streamnorge.com:8088/hls/tvo.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/kljua5X.png" group-title="Norway",TVModum (720p)
 https://cdn010.panaccess.com/5677_streams/TVMODUM/index.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/TVNorge_Logo_2024.svg/960px-TVNorge_Logo_2024.svg.png" group-title="Norway",TVNorge (1080p)
+http://edge02.cdn.omxx.net/live/no/no/unit/tv_norge_hd/index.m3u8
