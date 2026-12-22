@@ -1,4 +1,6 @@
 #EXTM3U
+#EXTINF:-1 tvg-logo="https://i.imgur.com/VdezHOv.png" group-title="Myanmar (Burma)",DVB TV (720p) [Geo-blocked]
+https://live-stream.dvb.no/hls/stream_src/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/MM5evnD.png" group-title="Myanmar (Burma)",Fortune TV (720p)
 http://103.215.194.93:8282/hls/fortunetv/vmix.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/Gffq8ks.png" group-title="Myanmar (Burma)",Hluttaw S & D
@@ -17,6 +19,8 @@ https://mrtvott.com/cache/MRTV-NRC-HD/master.m3u8
 https://mrtvott.com/cache/MRTV-SPORT/master.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/zyTQG9F.png" group-title="Myanmar (Burma)",MWD (720p) [Not 24/7]
 http://203.81.84.130/hls/mwd/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/4XV7cjU.png" group-title="Myanmar (Burma)",MWD Documentary [Geo-blocked]
+http://203.81.84.130/hls/mwd_document/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/5KRsqeF.png" group-title="Myanmar (Burma)",MWD Movies [Not 24/7]
 http://203.81.84.130/hls/mwd_movie/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/wb3Ku8X.png" group-title="Myanmar (Burma)",MWD Variety (720p) [Not 24/7]
