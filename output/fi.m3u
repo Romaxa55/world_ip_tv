@@ -1,6 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg" group-title="Finland",Disney Channel Scandinavia (360p)
-http://edge02.cdn.omxx.net/live/se/se/disney/disney_channel/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/fFIq7tY.png" group-title="Finland",Eveo (720p) [Not 24/7]
 https://live-fi.tvkaista.net/eveo/live.m3u8?hd=true
 #EXTINF:-1 tvg-logo="https://i.imgur.com/4t5JQLY.png" group-title="Finland",Hero (720p) [Not 24/7]
@@ -29,9 +27,9 @@ https://onnitv.digitacdn.net/live/ott/onnitv/playlist.m3u8
 https://live-fi.tvkaista.net/star-channel/live.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/JyJNiXy.png" group-title="Finland",Taivas TV7 (720p)
 https://vod.tv7.fi/tv7-fi/smil:tv7-fi.smil/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Yle_Teema_%26_Fem.svg/960px-Yle_Teema_%26_Fem.svg.png" group-title="Finland",Yle Teema & Fem (1080p)
-http://edge02.cdn.omxx.net/live/fi/fi/unit/yle_teema_fem_hd/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/6yXZwUL.png" group-title="Finland",Yle TV1 (720p)
-http://edge02.cdn.omxx.net/live/fi/fi/unit/yle_tv1_hd/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/4xkc6PL.png" group-title="Finland",Yle TV2 (1080p)
-http://edge02.cdn.omxx.net/live/fi/fi/unit/yle_tv2_hd/index.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Yle_Teema_%26_Fem.svg/960px-Yle_Teema_%26_Fem.svg.png" group-title="Finland",Yle Teema & Fem (1080p) [Not 24/7]
+https://yletvworld.akamaized.net/hls/live/622547/yletvteemafemw/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/6yXZwUL.png" group-title="Finland",Yle TV1 (1080p) [Not 24/7]
+https://yletvworld.akamaized.net/hls/live/622540/yletv1w/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/4xkc6PL.png" group-title="Finland",Yle TV2 (1080p) [Not 24/7]
+https://yletvworld.akamaized.net/hls/live/622541/yletv2w/index.m3u8
