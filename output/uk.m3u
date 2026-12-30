@@ -1,4 +1,14 @@
 #EXTM3U
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Fpaxyop.png" group-title="United Kingdom",4seven (1080p)
+http://94.130.33.171:8089/29/index.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/d/d4/5Action_logo.svg/960px-5Action_logo.svg.png" group-title="United Kingdom",5Action (1080p)
+http://94.130.33.171:8089/54/index.m3u8
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/2/22/5DRAMA.svg" group-title="United Kingdom",5Drama (1080p)
+http://94.130.33.171:8089/33/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/PI11s9s.png" group-title="United Kingdom",5STAR (1080p)
+http://94.130.33.171:8089/31/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Pi7so2l.png" group-title="United Kingdom",5USA (1080p)
+http://94.130.33.171:8089/32/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/IqgrV92.png" group-title="United Kingdom",Aastha UK (576p)
 https://aasthaott.akamaized.net/110923/smil:aasthauk.smil/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/8/86/Aastha_international.png/960px-Aastha_international.png" group-title="United Kingdom",Aastha International (576p)
@@ -11,7 +21,7 @@ https://a57e9c69976649b582a8d7604c00e69a.mediatailor.us-east-1.amazonaws.com/v1/
 https://stream.ecable.tv/afrobeats/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/lNGJGjy.png" group-title="United Kingdom",Ahlulbayt TV (1080p)
 https://cd198.anystream.uk:8082/hls/abtv3ng/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/K81vNbk.png" group-title="United Kingdom",Akaal Channel (396p) [Geo-blocked]
+#EXTINF:-1 tvg-logo="https://i.imgur.com/K81vNbk.png" group-title="United Kingdom",Akaal Channel (396p)
 https://cdn-globecast.akamaized.net/live/eds/akaal_tv/hls1_smart_akaal/akaal_tv.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/UjOxwdd.png" group-title="United Kingdom",Al Hiwar TV (1080p) [Not 24/7]
 https://mn-nl.mncdn.com/alhiwar_live/smil:alhiwar.smil/playlist.m3u8
@@ -35,8 +45,8 @@ http://85.237.89.70:9590/uk-s/BBC-Four-HD/index.m3u8
 https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_news/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://static.files.bbci.co.uk/ws/simorgh-assets/public/pashto/images/metadata/poster-1024x576.png" group-title="United Kingdom",BBC News Pashto (720p)
 https://vs-cmaf-pushb-ww.live.cf.md.bbci.co.uk/x=4/i=urn:bbc:pips:service:bbc_afghan_tv/pc_hd_abr_v2.mpd
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/BBC_One_logo_2021.svg/960px-BBC_One_logo_2021.svg.png" group-title="United Kingdom",BBC One (720p)
-https://r.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_one/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/BBC_One_logo_2021.svg/960px-BBC_One_logo_2021.svg.png" group-title="United Kingdom",BBC One (1080p)
+http://94.130.33.171:8089/1/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/4uTMnPb.png" group-title="United Kingdom",BBC Persian (1080p)
 https://vs-cmaf-pushb-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_persian_tv/hevc_iptv_mse_v0.mpd
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/BBC_Three_2022.svg/960px-BBC_Three_2022.svg.png" group-title="United Kingdom",BBC Three (1080p)
@@ -53,6 +63,8 @@ https://5caf24a595d94.streamlock.net:1937/pvyugfkzkc/pvyugfkzkc/playlist.m3u8
 http://85.237.89.70:9590/uk-s/Cartoon-Network/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/B29D2s1.png" group-title="United Kingdom",Cartoonito (United Kingdom) (576p)
 http://85.237.89.70:9590/uk-s/Cartoonito-HD/index.m3u8
+#EXTINF:-1 tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb2202.png" group-title="United Kingdom",Challenge (1080p)
+http://94.130.33.171:8089/56/index.m3u8
 #EXTINF:-1 tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1621.png" group-title="United Kingdom",Channel 4 (United Kingdom) (1080p)
 http://85.237.89.70:9590/uk-s/Channel-4/index.m3u8
 #EXTINF:-1 tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1800.png" group-title="United Kingdom",Channel 5 (United Kingdom) (1080p)
@@ -60,7 +72,7 @@ http://85.237.89.70:9590/uk-s/Channel-5/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/MyiA92q.png" group-title="United Kingdom",Clubbing TV UK (720p)
 https://a-cdn.klowdtv.com/live3/clubbingtv_720p/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/CNBC_2025.svg/960px-CNBC_2025.svg.png" group-title="United Kingdom",CNBC UK (1080p)
-https://amg01079-nbcuuk-amg01079c2-samsung-gb-1258.playouts.now.amagi.tv/playlist.m3u8
+http://94.130.33.171:8089/202/index.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Comedy_Central_2018.svg/960px-Comedy_Central_2018.svg.png" group-title="United Kingdom",Comedy Central (United Kingdom) (720p)
 http://85.237.89.70:9590/uk-s/Comedy-Central-HD/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/dDVZ5Vd.png" group-title="United Kingdom",Deadly Women (1080p)
@@ -69,8 +81,8 @@ https://d1mgh147xpmgs8.cloudfront.net/DeadlyWomen_GB.m3u8
 https://cd198.anystream.uk:9092/iqapp/d33ntv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb2401.png" group-title="United Kingdom",Discovery Channel (United Kingdom) (720p)
 http://85.237.89.70:9590/uk-s/Discovery-Channel/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/CDsoyjN.png" group-title="United Kingdom",DMAX (United Kingdom) (576p)
-http://85.237.89.70:9590/uk-s/Dmax/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/CDsoyjN.png" group-title="United Kingdom",DMAX (United Kingdom) (1080p)
+http://94.130.33.171:8089/72/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/lMICupK.png" group-title="United Kingdom",Dog the Bounty Hunter UK (1080p)
 https://amg00276-amg00276c11-rakuten-uk-3446.playouts.now.amagi.tv/playlist/amg00276-aetelevisionnetworksfast-dogthebountyhunterall-rakutenuk/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/tgWypVJ.png" group-title="United Kingdom",Dog Whisperer (1080p) [Geo-blocked]
@@ -81,6 +93,8 @@ https://amg00276-amg00276c2-samsung-gb-3485.playouts.now.amagi.tv/playlist.m3u8
 https://ukintl.dunyanews.tv/liveuk/ngrp:dunyalive_all/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/22MfjF4.png" group-title="United Kingdom",E4 (1080p)
 http://85.237.89.70:9590/uk-s/E4/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/bgQ6kz7.png" group-title="United Kingdom",EDGEsport
+https://tinyurl.com/EDGSASIA
 #EXTINF:-1 tvg-logo="https://i.imgur.com/9FMvaRK.png" group-title="United Kingdom",English Club TV
 https://dash2.antik.sk/live/test_ectv_hd_1200/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/olQJgm7.png" group-title="United Kingdom",Eurosport 1 UK (720p)
@@ -113,6 +127,8 @@ https://hlspackager.akamaized.net/live/DB/0413_GOD_TV/HLS/0413_GOD_TV.m3u8
 https://amg01753-narrativeentert-greatmovies-samsunguk-7z6eh.amagi.tv/playlist/amg01753-narrativeentert-greatmovies-samsunguk/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb3643.png" group-title="United Kingdom",GREAT! romance (1080p)
 https://amg01753-narrativeentert-greatchristmas-samsunguk-8atls.amagi.tv/playlist/amg01753-narrativeentert-greatchristmas-samsunguk/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb4266.png" group-title="United Kingdom",GREAT! tv (1080p)
+http://94.130.33.171:8089/60/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/P9eT0O9.png" group-title="United Kingdom",Hell's Kitchen (1080p)
 https://amg00654-itv-amg00654c1-samsung-au-1072.playouts.now.amagi.tv/itv-hellskitchen-samsung/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/VWHp5Tl.png" group-title="United Kingdom",Hobby Maker (720p)
@@ -131,20 +147,24 @@ http://en.imamhossaintv.com/live/ih3.m3u8
 https://aenetworks-insidecrime-rakuten.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/55RpaF3.png" group-title="United Kingdom",Iran International (1080p)
 https://hlspackager.akamaized.net/live/DB/IRAN_INTERNATIONAL/HLS/IRAN_INTERNATIONAL.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/bJdFH7x.png" group-title="United Kingdom",Islam Channel (576p)
+https://dtfe3weh30eb8.cloudfront.net/out/v1/islamchannel/islamtv-english/hls-ts/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/xwPekCF.png" group-title="United Kingdom",ITV1 (1080p)
 http://85.237.89.70:9590/uk-s/ITV-1/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/2BpUK0W.png" group-title="United Kingdom",ITV2 (1080p)
 http://85.237.89.70:9590/uk-s/ITV-2/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/JuyM2z5.png" group-title="United Kingdom",ITV3 (1080p)
 http://85.237.89.70:9590/uk-s/ITV-3/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/DYI4IA2.png" group-title="United Kingdom",ITV4 (720p)
-http://85.237.89.70:9590/uk-s/ITV-4/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/DYI4IA2.png" group-title="United Kingdom",ITV4 (1080p)
+http://94.130.33.171:8089/25/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/7oGGgfD.png" group-title="United Kingdom",Kanal Jadid
 https://kjhls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/w6uXMrK.png" group-title="United Kingdom",Kanshi TV (720p) [Not 24/7]
 https://live.kanshitv.co.uk/mobile/kanshitvkey.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/4kU1VNx.png" group-title="United Kingdom",KICC TV (1080p)
 https://hlspackager.akamaized.net/live/DB/KICC_TV/HLS/KICC_TV.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/hRqX1wW.png" group-title="United Kingdom",KMTV (720p)
+https://live.ex.co/content/livestream_3d8e9203-08dc-4422-a32c-5d290031c95b_69dd0b62ebe90e64cc0d383b_standard/livea/main_720p30.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/JgHbDmF.png" group-title="United Kingdom",LoveWorld UK (1080p) [Not 24/7]
 https://cdn3.wowza.com/5/L1Uzd2FrbVlLRG1W/live/smil:lwukweb.smil/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/q4BBDzw.png" group-title="United Kingdom",McLeod's Daughters (1080p)
@@ -153,6 +173,8 @@ https://amg00627-amg00627c5-samsung-nz-2807.playouts.now.amagi.tv/playlist/amg00
 https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_030/Stream/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/auecTS3.png" group-title="United Kingdom",Moonbug Kids (1080p)
 https://moonbug-rokuus.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/cx5YcAU.png" group-title="United Kingdom",More4 (1080p)
+http://94.130.33.171:8089/28/index.m3u8
 #EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/66d722d31878f200081c2c64/colorLogoPNG.png" group-title="United Kingdom",Most Haunted (1080p)
 https://amg00426-lds-amg00426c17-samsung-gb-10157.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/h1ejU90.png" group-title="United Kingdom",MovieSphere UK (1080p)
@@ -161,18 +183,22 @@ https://moviesphereuk-samsunguk.amagi.tv/playlist.m3u8
 https://amg00627-amg00627c23-samsung-au-4110.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://d2yv6y0n3qsl5c.cloudfront.net/MBEANP/MrBeanLiveAction-LG_LOGO_800x200.png" group-title="United Kingdom",Mr Bean Live Action (1080p)
 https://amg00627-amg00627c39-samsung-gb-5569.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/bYiRfAg.png" group-title="United Kingdom",MTA1 World (720p)
-https://chlivemta1.akamaized.net/hls/live/2008145/mta1/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/aVts0sz.png" group-title="United Kingdom",MTA2 Europe (720p)
-https://chlivemta1.akamaized.net/hls/live/2008145/mta2/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/m3PEldJ.png" group-title="United Kingdom",MTA3 Al-Arabia (1080p)
+#EXTINF:-1 tvg-logo="https://i.imgur.com/bYiRfAg.png" group-title="United Kingdom",MTA1 World (1080p)
 https://chlivemta1.akamaized.net/hls/live/2010556/mta3alarabia/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/aVts0sz.png" group-title="United Kingdom",MTA2 Europe (1080p)
+https://dq1c55erlhlb2.cloudfront.net/out/v1/prod-mtai-live-shared/prod_mta2_europe/prod_mta2_europe-origin-v1/index-hls.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/m3PEldJ.png" group-title="United Kingdom",MTA3 Al-Arabia (1080p)
+https://dq1c55erlhlb2.cloudfront.net/out/v1/prod-mtai-live-shared/prod_mta3_alarabia/prod_mta3_alarabia-origin-v1/index-hls.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/lmVeQQX.png" group-title="United Kingdom",MTA4 Africa (1080p)
-https://chlivemta.akamaized.net/hls/live/2010555/mtaafrica1/playlist.m3u8
+https://dq1c55erlhlb2.cloudfront.net/out/v1/prod-mtai-live-shared/prod_mta4_africa/prod_mta4_africa-origin-v1/index-hls.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/9Cobb2i.png" group-title="United Kingdom",MTA5 Africa (1080p)
-https://chlivemta.akamaized.net/hls/live/2010555/mtaafrica2/playlist.m3u8
+https://dq1c55erlhlb2.cloudfront.net/out/v1/prod-mtai-live-shared/prod_mta5_africa/prod_mta5_africa-origin-v1/index-hls.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/nhCNPJI.png" group-title="United Kingdom",MTA6 Asia (1080p)
+https://dq1c55erlhlb2.cloudfront.net/out/v1/prod-mtai-live-shared/prod_mta6_asia/prod_mta6_asia-origin-v1/index-hls.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/3Nl8Tpu.png" group-title="United Kingdom",MTA7 Asia (1080p)
+https://dq1c55erlhlb2.cloudfront.net/out/v1/prod-mtai-live-shared/prod_mta7_asia/prod_mta7_asia-origin-v1/index-hls.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/CF6X9wB.png" group-title="United Kingdom",MTA8 America (1080p)
-https://chlivemta.akamaized.net/hls/live/2016718/mta8/playlist.m3u8
+https://dq1c55erlhlb2.cloudfront.net/out/v1/prod-mtai-live-shared/prod_mta8_america/prod_mta8_america-origin-v1/index-hls.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/MTV_2021_%28brand_version%29.svg/960px-MTV_2021_%28brand_version%29.svg.png" group-title="United Kingdom",MTV (United Kingdom) (720p)
 http://85.237.89.70:9590/uk-s/MTV-Music/index.m3u8
 #EXTINF:-1 tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1834.png" group-title="United Kingdom",MUTV (720p)
@@ -233,6 +259,8 @@ https://cdn3.wowza.com/1/YStGZlJRdktzZkdK/VXROZWNW/hls/live/playlist.m3u8
 https://mumt06.tangotv.in/qYyB8fXVSANGATTV/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/AU5vSPF.png" group-title="United Kingdom",Sanskar UK (1080p)
 https://d34z4embz0hjf6.cloudfront.net/out/v1/7ac2789ff9a544a49337d1ffc54ce61c/index.m3u8
+#EXTINF:-1 tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1752.png" group-title="United Kingdom",Sky Arts (1080p)
+http://94.130.33.171:8089/20/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/hHEz5rq.png" group-title="United Kingdom",Sky Mix (1080p)
 http://94.130.33.171:8089/43/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/wZ2uj9d.png" group-title="United Kingdom",So... Real UK (720p)
@@ -276,17 +304,21 @@ https://amg00793-amg00793c5-vizio-us-2666.playouts.now.amagi.tv/playlist/amg0079
 #EXTINF:-1 tvg-logo="https://i.imgur.com/RwZ1hCN.png" group-title="United Kingdom",Trailers UK (1080p)
 https://amg01821-lovetvchannels-lovemagazineuk-samsungse-p1sf1.amagi.tv/playlist/amg01821-lovetvchannels-lovemagazineuk-samsungse/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/LK2NFst.png" group-title="United Kingdom",True Crime (1080p)
-https://b6cca454.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1nYl9UcnVlQ3JpbWVVS2Zyb21DQlNSZWFsaXR5X0hMUw/playlist.m3u8
+http://94.130.33.171:8089/49/index.m3u8
 #EXTINF:-1 tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb2306.png" group-title="United Kingdom",U&Dave (1080p)
 http://85.237.89.70:9590/uk-s/Dave-HD/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/cGBJx59.png" group-title="United Kingdom",U&Drama (1080p)
+http://94.130.33.171:8089/61/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/K1GKUug.png" group-title="United Kingdom",U&Eden (1080p)
 http://85.237.89.70:9590/uk-s/Eden-HD/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/puBkpGj.png" group-title="United Kingdom",U&W (1080p)
+http://94.130.33.171:8089/30/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/r3pqSHl.png" group-title="United Kingdom",U&Yesterday (1080p)
+http://94.130.33.171:8089/44/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/O9lwu23.png" group-title="United Kingdom",Undercover Boss Global (720p)
 https://all3media-international-undercoverboss-1-au.samsung.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/IQ2n0WY.png" group-title="United Kingdom",Utsav Bharat (720p)
 https://d1taaads3ztvmu.cloudfront.net/120723/smil:lifeokuk.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
-#EXTINF:-1 tvg-logo="https://i.imgur.com/TERVtWT.png" group-title="United Kingdom",Utsav Plus (720p)
-https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/gb/YuppTV/UtsavPlus.m3u8
 #EXTINF:-1 tvg-logo="https://framerusercontent.com/images/41VQQ7F0fYlp1MX1N4Ixog5QnPI.png" group-title="United Kingdom",WaterBear (1080p)
 https://amg01415-waterbearnetwor-waterbear-samsunguk-1h0y8.amagi.tv/playlist/amg01415-waterbearnetwor-waterbear-samsunguk/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/GYw6dpI.png" group-title="United Kingdom",wedotv Movies UK (1080p) [Geo-blocked]
